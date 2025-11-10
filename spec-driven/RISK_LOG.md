@@ -1,0 +1,3 @@
+- Device audio variance → mitigate via cross-fade and loop metadata.
+- SPL estimation accuracy → add calibration + conservative visuals.
+- Background restrictions → use foreground service, battery exemption guide.
